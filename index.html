@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agnes Bolo de Rolo | O Autêntico Sabor</title>
+    <link rel="icon" type="image/jpg" href="./img/logo.jpg">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Tailwind Configuração de Cores e Fontes -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            navy: '#131836',   /* Azul escuro da logo */
+                            gold: '#c29b57',   /* Dourado da logo */
+                            light: '#fbfaf8',  /* Fundo creme suave */
+                        }
+                    },
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'serif'],
+                        sans: ['"Lato"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-brand-light text-slate-800 font-sans antialiased">
+
+    <!-- Navegação -->
+    <nav class="fixed w-full z-50 bg-brand-navy shadow-lg transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex-shrink-0 flex items-center gap-3">
+                    <img src="./img/logo.jpg" alt="Logo Agnes" class="h-12 w-12 rounded-full border-2 border-brand-gold object-cover">
+                    <span class="font-serif text-brand-gold text-2xl font-bold tracking-wider">AGNES</span>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="text-white hover:text-brand-gold transition-colors font-medium">Início</a>
+                    <a href="#sobre" class="text-white hover:text-brand-gold transition-colors font-medium">Sobre Nós</a>
+                    <a href="#cardapio" class="text-white hover:text-brand-gold transition-colors font-medium">Cardápio</a>
+                    <a href="#contato" class="text-white hover:text-brand-gold transition-colors font-medium">Contato</a>
+                </div>
+                <!-- Mobile menu button (visual only for this template) -->
+                <div class="md:hidden flex items-center">
+                    <button class="text-brand-gold hover:text-white focus:outline-none">
+                        <svg class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Seção Home (Hero) -->
+    <section id="home" class="pt-32 pb-20 md:pt-48 md:pb-32 bg-brand-navy text-white relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10">
+            <!-- Padrão sutil de fundo (opcional) -->
+            <div class="w-full h-full" style="background-image: radial-gradient(#c29b57 1px, transparent 1px); background-size: 30px 30px;"></div>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 flex flex-col md:flex-row items-center gap-12">
+            <div class="md:w-full text-center md:text-left">
+                <p class="text-brand-gold font-serif italic text-xl mb-2">Tradição & Sofisticação</p>
+                <h1 class="font-serif text-4xl md:text-6xl font-bold leading-tight mb-6">A verdadeira arte do bolo de rolo pernambucano.</h1>
+                <p class="text-lg md:text-xl text-slate-300 mb-8 font-light max-w-lg mx-auto md:mx-0">
+                    Camadas finíssimas, recheios generosos e ingredientes selecionados para proporcionar uma experiência inesquecível ao seu paladar.
+                </p>
+                <a href="#cardapio" class="inline-block bg-brand-gold hover:bg-yellow-600 text-brand-navy font-bold text-lg py-4 px-10 rounded-full shadow-lg transition-transform hover:scale-105 duration-300">
+                    Ver Cardápio Completo
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Sobre Nós -->
+    <section id="sobre" class="py-20 bg-brand-light">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col-reverse md:flex-row items-center gap-16">
+                <div class="md:w-1/2 grid grid-cols-2 gap-4">
+                    <img src="./img/2-mini-naked.jpg" alt="Mini Naked" class="rounded-xl shadow-md object-cover h-48 w-full transform hover:-translate-y-1 transition duration-300">
+                    <img src="./img/5-noiva.jpg" alt="Bolo de Noiva" class="rounded-xl shadow-md object-cover h-48 w-full transform hover:-translate-y-1 transition duration-300 mt-8">
+                </div>
+                <div class="md:w-1/2">
+                    <h2 class="font-serif text-4xl font-bold text-brand-navy mb-6">Nossa História, Seu Momento.</h2>
+                    <div class="w-20 h-1 bg-brand-gold mb-6"></div>
+                    <p class="text-lg text-slate-600 mb-4 leading-relaxed">
+                        A <strong class="text-brand-navy">Agnes Bolo de Rolo</strong> nasceu da paixão por uma das maiores tradições gastronômicas do nosso estado. Combinamos a precisão e o cuidado para criar a receita perfeita, resultando em massas incrivelmente finas que derretem na boca.
+                    </p>
+                    <p class="text-lg text-slate-600 leading-relaxed mb-8">
+                        Seja para um café da tarde especial, para presentear quem você ama, ou para adoçar eventos inesquecíveis, nossos bolos são preparados artesanalmente com amor, dedicação e os melhores ingredientes do mercado.
+                    </p>
+                    <div class="grid grid-cols-2 gap-6 border-t border-slate-200 pt-8">
+                        <div>
+                            <h4 class="font-serif text-brand-gold text-2xl font-bold">100%</h4>
+                            <p class="text-slate-500 font-medium text-sm uppercase tracking-wider">Artesanal</p>
+                        </div>
+                        <div>
+                            <h4 class="font-serif text-brand-gold text-2xl font-bold">Premium</h4>
+                            <p class="text-slate-500 font-medium text-sm uppercase tracking-wider">Ingredientes</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Cardápio -->
+    <section id="cardapio" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="text-center mb-16">
+                <h2 class="font-serif text-4xl md:text-5xl font-bold text-brand-navy mb-4">Nosso Cardápio</h2>
+                <div class="w-24 h-1 bg-brand-gold mx-auto mb-6"></div>
+                <p class="text-lg text-slate-500 max-w-2xl mx-auto">Escolha o seu sabor favorito. Trabalhamos com opções tradicionais, especiais e formatos ideais para lembrancinhas.</p>
+            </div>
+
+            <!-- Categoria: Lembrancinhas e Porções Individuais -->
+            <h3 class="font-serif text-3xl text-brand-navy mb-8 border-l-4 border-brand-gold pl-4">Lembrancinhas</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-16">
+                
+                <!-- Produto: Mini Naked -->
+                <div class="bg-brand-light rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 group">
+                    <div class="overflow-hidden h-60">
+                        <img src="./img/2-mini-naked.jpg" alt="Mini Naked" class="w-full h-full object-cover transform group-hover:scale-110 transition duration-500">
+                    </div>
+                    <div class="p-6">
+                        <h4 class="font-serif text-xl font-bold text-brand-navy mb-3">Mini Naked</h4>
+                        <p class="text-3xl font-bold text-brand-gold mb-2">R$ 7,00 <span class="text-sm text-slate-400 font-normal">/un</span></p>
+                        <p class="text-xs font-semibold text-brand-navy bg-yellow-100 px-3 py-1.5 rounded-full inline-block">Pedido mínimo: 30 un.</p>
+                    </div>
+                </div>
+
+                <!-- Produto: Mini Rolinho -->
+                <div class="bg-brand-light rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 group">
+                    <div class="overflow-hidden h-60">
+                        <img src="./img/7-mini-rolinho.jpg" alt="Mini Rolinho" class="w-full h-full object-cover transform group-hover:scale-110 transition duration-500">
+                    </div>
+                    <div class="p-6">
+                        <h4 class="font-serif text-xl font-bold text-brand-navy mb-3">Mini Rolinho</h4>
+                        <p class="text-3xl font-bold text-brand-gold mb-2">R$ 6,00 <span class="text-sm text-slate-400 font-normal">/un</span></p>
+                        <p class="text-xs font-semibold text-brand-navy bg-yellow-100 px-3 py-1.5 rounded-full inline-block">Pedido mínimo: 15 un.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Categoria: Tradicionais -->
+            <h3 class="font-serif text-3xl text-brand-navy mb-8 border-l-4 border-brand-gold pl-4">Tradicionais</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-16">
+                
+                <!-- Produto: Goiabada -->
+                <div class="bg-brand-light rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 group">
+                    <div class="overflow-hidden h-60">
+                        <img src="./img/4-goiabada.jpg" alt="Goiabada Tradicional" class="w-full h-full object-cover transform group-hover:scale-110 transition duration-500">
+                    </div>
+                    <div class="p-6">
+                        <h4 class="font-serif text-xl font-bold text-brand-navy mb-4">Goiabada Tradicional</h4>
+                        <div class="space-y-3">
+                            <div class="flex justify-between items-end border-b border-slate-200 pb-2">
+                                <span class="text-slate-500">500g</span>
+                                <span class="text-xl font-bold text-brand-gold">R$ 30,00</span>
+                            </div>
+                            <div class="flex justify-between items-end">
+                                <span class="text-slate-500">1kg</span>
+                                <span class="text-xl font-bold text-brand-gold">R$ 60,00</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produto: Doce de Leite -->
+                <div class="bg-brand-light rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 group">
+                    <div class="overflow-hidden h-60">
+                        <img src="./img/11-doce-de-leite.jpg" alt="Doce de Leite" class="w-full h-full object-cover transform group-hover:scale-110 transition duration-500">
+                    </div>
+                    <div class="p-6">
+                        <h4 class="font-serif text-xl font-bold text-brand-navy mb-4">Doce de Leite</h4>
+                        <div class="space-y-3">
+                            <div class="flex justify-between items-end border-b border-slate-200 pb-2">
+                                <span class="text-slate-500">500g</span>
+                                <span class="text-xl font-bold text-brand-gold">R$ 50,00</span>
+                            </div>
+                            <div class="flex justify-between items-end">
+                                <span class="text-slate-500">1kg</span>
+                                <span class="text-xl font-bold text-brand-gold">R$ 100,00</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Categoria: Especiais -->
+            <h3 class="font-serif text-3xl text-brand-navy mb-8 border-l-4 border-brand-gold pl-4">Sabores Especiais</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                
+                <!-- Produto: Paçoca -->
+                <div class="bg-brand-light rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 group">
+                    <div class="overflow-hidden h-52">
+                        <img src="./img/3-pacoca.jpg" alt="Bolo sabor Paçoca" class="w-full h-full object-cover transform group-hover:scale-110 transition duration-500">
+                    </div>
+                    <div class="p-5">
+                        <h4 class="font-serif text-lg font-bold text-brand-navy mb-4">Sabor Paçoca</h4>
+                        <div class="space-y-2">
+                            <div class="flex justify-between items-end border-b border-slate-200 pb-1">
+                                <span class="text-sm text-slate-500">500g</span>
+                                <span class="font-bold text-brand-gold">R$ 40,00</span>
+                            </div>
+                            <div class="flex justify-between items-end pt-1">
+                                <span class="text-sm text-slate-500">1kg</span>
+                                <span class="font-bold text-brand-gold">R$ 80,00</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produto: Bolo de Noiva -->
+                <div class="bg-brand-light rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 group">
+                    <div class="overflow-hidden h-52">
+                        <img src="./img/5-noiva.jpg" alt="Bolo de Noiva" class="w-full h-full object-cover transform group-hover:scale-110 transition duration-500">
+                    </div>
+                    <div class="p-5">
+                        <h4 class="font-serif text-lg font-bold text-brand-navy mb-4">Bolo de Noiva</h4>
+                        <div class="space-y-2">
+                            <div class="flex justify-between items-end border-b border-slate-200 pb-1">
+                                <span class="text-sm text-slate-500">500g</span>
+                                <span class="font-bold text-brand-gold">R$ 50,00</span>
+                            </div>
+                            <div class="flex justify-between items-end pt-1">
+                                <span class="text-sm text-slate-500">1kg</span>
+                                <span class="font-bold text-brand-gold">R$ 100,00</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produto: Limão -->
+                <div class="bg-brand-light rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 group">
+                    <div class="overflow-hidden h-52">
+                        <img src="./img/6-limao.jpg" alt="Limão" class="w-full h-full object-cover transform group-hover:scale-110 transition duration-500">
+                    </div>
+                    <div class="p-5">
+                        <h4 class="font-serif text-lg font-bold text-brand-navy mb-4">Sabor Limão</h4>
+                        <div class="space-y-2">
+                            <div class="flex justify-between items-end border-b border-slate-200 pb-1">
+                                <span class="text-sm text-slate-500">500g</span>
+                                <span class="font-bold text-brand-gold">R$ 40,00</span>
+                            </div>
+                            <div class="flex justify-between items-end pt-1">
+                                <span class="text-sm text-slate-500">1kg</span>
+                                <span class="font-bold text-brand-gold">R$ 80,00</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produto: Romeu e Julieta -->
+                <div class="bg-brand-light rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 group">
+                    <div class="overflow-hidden h-52">
+                        <img src="./img/8-romeu-julieta.jpg" alt="Romeu e Julieta" class="w-full h-full object-cover transform group-hover:scale-110 transition duration-500">
+                    </div>
+                    <div class="p-5">
+                        <h4 class="font-serif text-lg font-bold text-brand-navy mb-4">Romeu e Julieta</h4>
+                        <div class="space-y-2">
+                            <div class="flex justify-between items-end border-b border-slate-200 pb-1">
+                                <span class="text-sm text-slate-500">500g</span>
+                                <span class="font-bold text-brand-gold">R$ 40,00</span>
+                            </div>
+                            <div class="flex justify-between items-end pt-1">
+                                <span class="text-sm text-slate-500">1kg</span>
+                                <span class="font-bold text-brand-gold">R$ 80,00</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produto: Panetone -->
+                <div class="bg-brand-light rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 group">
+                    <div class="overflow-hidden h-52">
+                        <img src="./img/9-panetone.jpg" alt="Panetone" class="w-full h-full object-cover transform group-hover:scale-110 transition duration-500">
+                    </div>
+                    <div class="p-5">
+                        <h4 class="font-serif text-lg font-bold text-brand-navy mb-4">Especial Panetone</h4>
+                        <div class="space-y-2">
+                            <div class="flex justify-between items-end border-b border-slate-200 pb-1">
+                                <span class="text-sm text-slate-500">500g</span>
+                                <span class="font-bold text-brand-gold">R$ 60,00</span>
+                            </div>
+                            <div class="flex justify-between items-end pt-1">
+                                <span class="text-sm text-slate-500">1kg</span>
+                                <span class="font-bold text-brand-gold">R$ 120,00</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produto: Chocolatudo -->
+                <div class="bg-brand-light rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 group">
+                    <div class="overflow-hidden h-52">
+                        <img src="./img/10-chocolatudo.jpg" alt="Chocolatudo" class="w-full h-full object-cover transform group-hover:scale-110 transition duration-500">
+                    </div>
+                    <div class="p-5">
+                        <h4 class="font-serif text-lg font-bold text-brand-navy mb-4">Chocolatudo</h4>
+                        <div class="space-y-2">
+                            <div class="flex justify-between items-end border-b border-slate-200 pb-1">
+                                <span class="text-sm text-slate-500">500g</span>
+                                <span class="font-bold text-brand-gold">R$ 60,00</span>
+                            </div>
+                            <div class="flex justify-between items-end pt-1">
+                                <span class="text-sm text-slate-500">1kg</span>
+                                <span class="font-bold text-brand-gold">R$ 120,00</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produto: Chocolate com Maracujá -->
+                <div class="bg-brand-light rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 group">
+                    <div class="overflow-hidden h-52">
+                        <img src="./img/12-chocolate-maracuja.jpg" alt="Chocolate com Maracujá" class="w-full h-full object-cover transform group-hover:scale-110 transition duration-500">
+                    </div>
+                    <div class="p-5">
+                        <h4 class="font-serif text-lg font-bold text-brand-navy mb-4 text-truncate">Chocolate c/ Maracujá</h4>
+                        <div class="space-y-2">
+                            <div class="flex justify-between items-end border-b border-slate-200 pb-1">
+                                <span class="text-sm text-slate-500">500g</span>
+                                <span class="font-bold text-brand-gold">R$ 60,00</span>
+                            </div>
+                            <div class="flex justify-between items-end pt-1">
+                                <span class="text-sm text-slate-500">1kg</span>
+                                <span class="font-bold text-brand-gold">R$ 120,00</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Rodapé de Contato -->
+    <footer id="contato" class="bg-brand-navy pt-20 pb-10 border-t-8 border-brand-gold relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12 mb-16 text-center md:text-left">
+                
+                <!-- Coluna 1: Marca -->
+                <div class="flex flex-col items-center md:items-start">
+                    <div class="flex items-center gap-3 mb-6">
+                        <img src="./img/logo.jpg" alt="Logo Agnes" class="h-16 w-16 rounded-full border-2 border-brand-gold object-cover">
+                        <span class="font-serif text-brand-gold text-3xl font-bold">AGNES</span>
+                    </div>
+                    <p class="text-slate-300 text-sm leading-relaxed mb-6">
+                        O autêntico bolo de rolo pernambucano feito com amor, engenharia e precisão para garantir a melhor experiência na sua mesa.
+                    </p>
+                </div>
+
+                <!-- Coluna 2: Links Rápidos -->
+                <div>
+                    <h4 class="font-serif text-white text-xl font-bold mb-6">Acesso Rápido</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#home" class="text-slate-300 hover:text-brand-gold transition-colors">Início</a></li>
+                        <li><a href="#sobre" class="text-slate-300 hover:text-brand-gold transition-colors">Nossa História</a></li>
+                        <li><a href="#cardapio" class="text-slate-300 hover:text-brand-gold transition-colors">Cardápio Completo</a></li>
+                    </ul>
+                </div>
+
+                <!-- Coluna 3: Contato -->
+                <div>
+                    <h4 class="font-serif text-white text-xl font-bold mb-6">Faça seu Pedido</h4>
+                    <p class="text-slate-300 mb-6">Atendemos sob encomenda para garantir o sabor e o frescor em cada fatia.</p>
+                    <div class="flex flex-wrap gap-3">
+                        <a href="https://www.instagram.com/agnesboloderolo/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 bg-pink-600 hover:bg-pink-700 text-white font-bold py-3 px-6 rounded-full shadow-lg transition-colors duration-300">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8A5.8 5.8 0 0 1 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8A3.6 3.6 0 0 0 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6A3.6 3.6 0 0 0 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3Z"/>
+                            </svg>
+                            Instagram
+                        </a>
+                        <a href="https://api.whatsapp.com/send/?phone=5581985304208&text&type=phone_number&app_absent=0" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 bg-green-500 hover:bg-green-600 text-white font-bold py-3 px-6 rounded-full shadow-lg transition-colors duration-300">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/>
+                            </svg>
+                            WhatsApp
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-slate-700 pt-8 flex flex-col md:flex-row justify-between items-center text-sm text-slate-400">
+                <p>&copy; 2026 Agnes Bolo de Rolo. Todos os direitos reservados.</p>
+                <p class="mt-2 md:mt-0">Feito com perfeição.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
